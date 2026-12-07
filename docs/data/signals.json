@@ -130,5 +130,29 @@
     "action": "定投 3 倍,可动用备用资金(建议 3 倍)",
     "percentile": 14.0,
     "prev_percentile": 15.3
+  },
+  {
+    "time": "2026-12-07 15:48",
+    "date": "2026-12-07",
+    "code": "SP500",
+    "name": "标普500",
+    "direction": "buy",
+    "direction_cn": "定投",
+    "tier": "15–25",
+    "action": "定投 2 倍(建议 2 倍)",
+    "percentile": 22.4,
+    "prev_percentile": 25.1
+  },
+  {
+    "time": "2026-12-07 15:48",
+    "date": "2026-12-07",
+    "code": "NDX",
+    "name": "纳指100",
+    "direction": "buy",
+    "direction_cn": "定投",
+    "tier": "0–15",
+    "action": "定投 3 倍,可动用备用资金(建议 3 倍)",
+    "percentile": 12.5,
+    "prev_percentile": 18.4
   }
 ]
