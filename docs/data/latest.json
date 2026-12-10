@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:40",
+  "updated_at": "2026-12-10 16:10",
   "thresholds": {
     "buy": 40,
     "sell": 75
@@ -8,10 +8,10 @@
     {
       "code": "SH000300",
       "name": "沪深300",
-      "pe": 13.48,
-      "percentile": 66.2,
+      "pe": 13.43,
+      "percentile": 65.4,
       "proxy": false,
-      "data_date": "2026-12-08",
+      "data_date": "2026-12-09",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -22,10 +22,10 @@
     {
       "code": "SH000905",
       "name": "中证500",
-      "pe": 27.83,
-      "percentile": 60.4,
+      "pe": 27.69,
+      "percentile": 59.7,
       "proxy": false,
-      "data_date": "2026-12-08",
+      "data_date": "2026-12-09",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -36,10 +36,10 @@
     {
       "code": "SP500",
       "name": "标普500",
-      "pe": 22.35,
-      "percentile": 22.0,
+      "pe": 22.29,
+      "percentile": 21.8,
       "proxy": false,
-      "data_date": "2026-12-08",
+      "data_date": "2026-12-09",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -53,10 +53,10 @@
     {
       "code": "NDX",
       "name": "纳指100",
-      "pe": 24.99,
-      "percentile": 12.3,
+      "pe": 24.89,
+      "percentile": 11.8,
       "proxy": false,
-      "data_date": "2026-12-08",
+      "data_date": "2026-12-09",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
