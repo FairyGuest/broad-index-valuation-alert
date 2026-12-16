@@ -154,5 +154,17 @@
     "action": "定投 3 倍,可动用备用资金(建议 3 倍)",
     "percentile": 12.5,
     "prev_percentile": 18.4
+  },
+  {
+    "time": "2026-12-16 13:11",
+    "date": "2026-12-16",
+    "code": "SP500",
+    "name": "标普500",
+    "direction": "buy",
+    "direction_cn": "定投",
+    "tier": "0–15",
+    "action": "定投 3 倍,可动用备用资金(建议 3 倍)",
+    "percentile": 14.8,
+    "prev_percentile": 18.3
   }
 ]

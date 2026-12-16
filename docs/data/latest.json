@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 19:19",
+  "updated_at": "2026-12-16 13:11",
   "thresholds": {
     "buy": 40,
     "sell": 75
@@ -36,27 +36,27 @@
     {
       "code": "SP500",
       "name": "标普500",
-      "pe": 21.73,
-      "percentile": 18.3,
+      "pe": 21.21,
+      "percentile": 14.8,
       "proxy": false,
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-15",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
       "zone": "buy",
       "zone_label": "定投区",
       "tier": {
-        "label": "15–25",
-        "action": "定投 2 倍(建议 2 倍)"
+        "label": "0–15",
+        "action": "定投 3 倍,可动用备用资金(建议 3 倍)"
       }
     },
     {
       "code": "NDX",
       "name": "纳指100",
-      "pe": 24.44,
-      "percentile": 8.8,
+      "pe": 23.89,
+      "percentile": 5.9,
       "proxy": false,
-      "data_date": "2026-12-14",
+      "data_date": "2026-12-15",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
