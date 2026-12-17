@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:11",
+  "updated_at": "2026-12-17 11:28",
   "thresholds": {
     "buy": 40,
     "sell": 75
@@ -8,10 +8,10 @@
     {
       "code": "SH000300",
       "name": "沪深300",
-      "pe": 13.18,
-      "percentile": 59.3,
+      "pe": 13.17,
+      "percentile": 58.8,
       "proxy": false,
-      "data_date": "2026-12-15",
+      "data_date": "2026-12-16",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -22,10 +22,10 @@
     {
       "code": "SH000905",
       "name": "中证500",
-      "pe": 26.08,
-      "percentile": 51.1,
+      "pe": 26.05,
+      "percentile": 50.9,
       "proxy": false,
-      "data_date": "2026-12-15",
+      "data_date": "2026-12-16",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -36,27 +36,27 @@
     {
       "code": "SP500",
       "name": "标普500",
-      "pe": 21.21,
-      "percentile": 14.8,
+      "pe": 21.46,
+      "percentile": 16.2,
       "proxy": false,
-      "data_date": "2026-12-15",
+      "data_date": "2026-12-16",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
       "zone": "buy",
       "zone_label": "定投区",
       "tier": {
-        "label": "0–15",
-        "action": "定投 3 倍,可动用备用资金(建议 3 倍)"
+        "label": "15–25",
+        "action": "定投 2 倍(建议 2 倍)"
       }
     },
     {
       "code": "NDX",
       "name": "纳指100",
-      "pe": 23.89,
-      "percentile": 5.9,
+      "pe": 24.25,
+      "percentile": 7.8,
       "proxy": false,
-      "data_date": "2026-12-15",
+      "data_date": "2026-12-16",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
