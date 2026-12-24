@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:07",
+  "updated_at": "2026-12-24 18:51",
   "thresholds": {
     "buy": 40,
     "sell": 75
@@ -8,10 +8,10 @@
     {
       "code": "SH000300",
       "name": "沪深300",
-      "pe": 13.13,
-      "percentile": 57.5,
+      "pe": 13.1,
+      "percentile": 57.0,
       "proxy": false,
-      "data_date": "2026-12-23",
+      "data_date": "2026-12-24",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -22,10 +22,10 @@
     {
       "code": "SH000905",
       "name": "中证500",
-      "pe": 25.42,
-      "percentile": 46.5,
+      "pe": 25.52,
+      "percentile": 47.1,
       "proxy": false,
-      "data_date": "2026-12-23",
+      "data_date": "2026-12-24",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
