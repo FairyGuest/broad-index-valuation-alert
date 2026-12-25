@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 18:51",
+  "updated_at": "2026-12-25 10:58",
   "thresholds": {
     "buy": 40,
     "sell": 75
@@ -36,10 +36,10 @@
     {
       "code": "SP500",
       "name": "标普500",
-      "pe": 22.38,
-      "percentile": 22.5,
+      "pe": 22.55,
+      "percentile": 23.4,
       "proxy": false,
-      "data_date": "2026-12-23",
+      "data_date": "2026-12-24",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
@@ -53,10 +53,10 @@
     {
       "code": "NDX",
       "name": "纳指100",
-      "pe": 28.45,
-      "percentile": 37.4,
+      "pe": 28.65,
+      "percentile": 38.4,
       "proxy": false,
-      "data_date": "2026-12-23",
+      "data_date": "2026-12-24",
       "source_label": "蛋卷·PE-TTM分位(近10年)",
       "window_label": "近10年",
       "sample_size": 0,
