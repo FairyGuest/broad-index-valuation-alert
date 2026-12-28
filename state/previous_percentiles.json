@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T10:34:23+08:00",
+  "updated_at": "2026-12-28T13:57:34+08:00",
   "indices": {
     "SH000300": {
       "name": "沪深300",
-      "prev_percentile": 57.0,
+      "prev_percentile": 56.8,
       "cur_percentile": 56.8,
       "signal_state": "none",
       "tier_depth": 0,
@@ -12,7 +12,7 @@
     },
     "SH000905": {
       "name": "中证500",
-      "prev_percentile": 47.1,
+      "prev_percentile": 45.1,
       "cur_percentile": 45.1,
       "signal_state": "none",
       "tier_depth": 0,
@@ -33,7 +33,7 @@
     },
     "NDX": {
       "name": "纳指100",
-      "prev_percentile": 38.4,
+      "prev_percentile": 38.3,
       "cur_percentile": 38.3,
       "signal_state": "buy",
       "tier_depth": 1,
@@ -44,5 +44,5 @@
       "last_push_date": "2026-12-07"
     }
   },
-  "last_digest_date": "2026-12-26"
+  "last_digest_date": "2026-12-28"
 }
