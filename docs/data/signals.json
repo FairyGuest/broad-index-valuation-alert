@@ -166,5 +166,17 @@
     "action": "定投 3 倍,可动用备用资金(建议 3 倍)",
     "percentile": 14.8,
     "prev_percentile": 18.3
+  },
+  {
+    "time": "2026-12-31 11:49",
+    "date": "2026-12-31",
+    "code": "NDX",
+    "name": "纳指100",
+    "direction": "buy",
+    "direction_cn": "定投",
+    "tier": "25–35",
+    "action": "定投 1.5 倍(建议 1.5 倍)",
+    "percentile": 34.8,
+    "prev_percentile": 36.4
   }
 ]
